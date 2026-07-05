@@ -110,3 +110,5 @@ git clone https://github.com/HisMax/awesome-openclaw-ob.git
 本知识库采用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 许可证。
 
 <p align="center">如果这个知识库对你有帮助，请给一个 ⭐ Star！</p>
+
+- **[Context Kit](https://github.com/JDDavenport/context-kit)** — Personal Context Artifacts: 4 Markdown templates (wiki, mental-models, voice, protocols) + 5 Claude Code skills. Solves context amnesia — every session starts context-full. MIT, one-command install.
